@@ -1,1 +1,3 @@
-Welcome to the Parkitect-DebugMods wiki!
+# Debugging Parkitect Mods
+* **[Logging](./Logging)**
+* **[Debugging](./Debugging)**
